@@ -4,11 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Kaba's Portfolio</title>
+    <link rel="stylesheet" href="./first.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto&display=swap" rel="stylesheet">
+
 </head>
 <body>
 
     <header>
-    <nav style="background-color: #2c3e50; padding: 20px; text-align: center;">
+    <nav class="navbar" style="background-color: #2c3e50; padding: 20px; text-align: center;">
         <a href="home.html" style="text-decoration: none; color: #ffffff; margin :5px">Home</a>
         <a href="work.html" style=" text-decoration: none; color: #ffffff; margin :5px">Work</a>
         <a href="resume.html" style="text-decoration: none; color: #ffffff; margin :5px">Resume</a>
@@ -17,7 +20,7 @@
 </header>
 
     <section id="home">
-        <h1 style="color: #2c3e50;">Bienvenue sur mon portfolio</h1>
+        <h1 class="titre" style="color: #2c3e50;">Bienvenue sur mon portfolio</h1>
         <p>Je suis un passionné du développement web et je partage ici mes réalisations.</p>
         <video width="320" height="240" controls>
                 <source src="./Video/WhatsApp Vidéo 2025-08-26 à 22.53.27_d9555007.mp4" type="video/mp4">
@@ -26,27 +29,27 @@
     </section>
 
      <section id="resume">
-        <h2>Mon Curriculum Vitae</h2>
+        <h2 class="titre">Mon Curriculum Vitae</h2>
         
         <h3>Formation</h3>
         <ul>
             <li>2023 - Certificat Web Design, British American College school</li>
-            <li>2024 - Licence 1 Big Data, DIT: Dakar Institu of Technology</li>
+            <li>2024 - Licence 1 Big Data, DIT: Dakar Institut of Technology</li>
             <li>2025 - Licence 2 genie Logiciel, ISI : Institut Superieur d'Informatique</li>
         </ul>
         <h3>Télécharger mon CV</h3>
-        <a href="mon-cv.pdf" download>Télécharger le PDF</a>
+        <a class="btn" href="mon-cv.pdf" download>Télécharger le PDF</a>
     </section>
 
 <section id="contact">
-    <h2>Contactez-moi</h2>
+    <h2 class="titre">Contactez-moi</h2>
     <p>
         Email : <a href="akeita476@gmail.com" style="color: #3498db; text-decoration: none;">akeita476@gmail.com</a><br>
         Téléphone : <a href="tel:+221 78 712 70 69" style="color: #3498db; text-decoration: none;">+221 78 712 70 69</a>
     </p>
 </section>
 
-    <footer style="text-align: center; padding: 2rem; background-color: #2c3e50; color: white;">
+    <footer class="footer" style="text-align: center; padding: 2rem; background-color: #2c3e50; color: white;">
         <p>&copy; 2023 Mon Portfolio. Tous droits réservés.</p>
         <p style="margin: 0;">
             <a href="#home" style="color: #ecf0f1; text-decoration: none;">Accueil</a> |
